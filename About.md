@@ -8,7 +8,7 @@ A web-interface to reserve TF2 gameservers
 |-----------|--------------------------------------------------------|
 | !timeleft | Lets you know how much time is left in the reservation |
 
-#### Usable by reserver of the server:
+#### Usable by user that reserved the server:
 | cmd     | Explanation          |
 |---------|----------------------|
 | !extend | Extends the time of the reservation by 1 hour |
