@@ -11,9 +11,9 @@ A web-interface to reserve TF2 gameservers
 | !timeleft | Lets you know how much time is left in the reservation |
 
 #### Usable by reserver of the server:
-| cmd     | explanation          |
+| cmd     | Explanation          |
 |---------|----------------------|
-| !extend | extends the time of the reservation by 1 hour |
+| !extend | Extends the time of the reservation by 1 hour |
 | !end    | ends the reservation |
-| !rcon <cmd>  | this runs whatever you placed after |
+| !rcon <cmd>  | This runs whatever you placed after the cmd (with a space as rcon) for example you can run "!rcon changelevel koth_product" to change the map on the server to koth_product|
 
