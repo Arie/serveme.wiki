@@ -1,4 +1,3 @@
-## API
 There's a simple JSON API to create and stop reservations. It typically returns a prefilled JSON response, which you can edit and send to one of the URLs listed in the "actions".
 
 ### Authentication
