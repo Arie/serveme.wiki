@@ -3,8 +3,6 @@ A web-interface to reserve TF2 gameservers
 
 ## In game commands:
 
--  !timeleft - 
-
 #### Usable by everyone:
 | cmd       | explanation                                            |
 |-----------|--------------------------------------------------------|
